@@ -8,3 +8,5 @@ updates:
       interval: weekly
     reviewers:
       - lzaoral
+    ignore:
+      - dependency-name: github/codeql-action
